@@ -37,7 +37,7 @@ so that the audience can already familiarize themselves with the topic.
 | 12 | 19.11 | Lasha | [Paper](https://aclanthology.org/2026.akbc-1.22/) | [Slides](week_12/NLI-LEX.CS-NLP-UU-RG%20.pdf) |
 | 13 | 26.11 | Yuxuan Wang | ? ||
 | 14 | 03.12 | Daniil | ? ||
-| 15 | 10.12 | Tao | ? ||
+| 15 | 10.12 | Tao | Discussion: Why we dislike the AI vibe? seen from NLP and sociolinguistics ||
 | 16 | 17.12 | Lucia | ? ||
 | ... | ... | ... | ... ||
 | (new year) | 14.01 | ... | ? ||
